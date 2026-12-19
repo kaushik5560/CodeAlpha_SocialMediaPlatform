@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Sign Up — PulseNet</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="site-navbar"></header>
+
+  <main class="container">
+    <div class="auth-wrap card">
+      <div class="tabs-2">
+        <button class="tab-btn active" id="tab-login" type="button">Login</button>
+        <button class="tab-btn" id="tab-register" type="button">Sign Up</button>
+      </div>
+
+      <form id="login-form" style="display:flex; flex-direction:column; gap:12px;">
+        <input class="input" id="login-email" type="email" required placeholder="Email" />
+        <input class="input" id="login-password" type="password" required placeholder="Password" />
+        <button class="btn btn-primary" type="submit">Sign In</button>
+      </form>
+
+      <form id="reg-form" style="display:none; flex-direction:column; gap:12px;">
+        <input class="input" id="reg-name" type="text" required placeholder="Full Name" />
+        <input class="input" id="reg-username" type="text" required placeholder="Username (e.g. code_ninja)" />
+        <input class="input" id="reg-email" type="email" required placeholder="Email" />
+        <input class="input" id="reg-password" type="password" required minlength="6" placeholder="Password (min 6 chars)" />
+        <button class="btn btn-primary" type="submit">Create Account</button>
+      </form>
+
+      <div class="demo-box">
+        <strong>Demo Account:</strong> <code>demo@codealpha.tech</code> / <code>demo123</code>
+        <button class="btn btn-secondary btn-sm" id="fill-demo" type="button" style="margin-left:8px;">Auto-fill</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

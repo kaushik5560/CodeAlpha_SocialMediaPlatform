@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseNet — Social Media Platform</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="site-navbar"></header>
+
+  <main class="container layout">
+    <aside>
+      <div class="card">
+        <div id="sidebar-user" style="margin-bottom: 12px;"></div>
+        <div class="side-menu">
+          <button class="side-item active" id="nav-all" type="button">🏠 Global Feed</button>
+          <button class="side-item" id="nav-following" type="button">👥 Following Feed</button>
+          <a class="side-item" id="nav-my-profile" href="auth.html">👤 My Profile</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.95rem; margin-bottom:10px;">Trending Tags</h3>
+        <div id="trending-tags" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+      </div>
+    </aside>
+
+    <section>
+      <div class="card" id="composer-card"></div>
+
+      <div class="feed-tabs">
+        <button class="feed-tab active" data-feed="all" type="button">All Posts</button>
+        <button class="feed-tab" data-feed="following" type="button">Following</button>
+      </div>
+
+      <div id="active-tag-banner" style="display:none; margin-bottom:12px;"></div>
+      <div id="feed-list"></div>
+    </section>
+
+    <aside>
+      <div class="card">
+        <h3 style="font-size:0.98rem; margin-bottom:8px;">Who to Follow</h3>
+        <div id="suggestions-list"></div>
+      </div>
+      <div class="card" style="font-size:0.84rem; color:var(--muted);">
+        <strong style="color:var(--text);">CodeAlpha Task 2</strong><br />
+        Profiles, posts, comments, likes &amp; follow system powered by Express.js &amp; SQLite.
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
